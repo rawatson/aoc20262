@@ -1,0 +1,23 @@
+# Credentials & local secrets
+.env
+.env.*
+!.env.example
+
+# Advent of Code inputs & cached puzzle HTML/prose (per AoC redistribution policy)
+.cache/
+**/input.txt
+**/puzzle*.html
+**/puzzle*.md
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# OS files
+.DS_Store

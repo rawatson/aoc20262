@@ -1,0 +1,16 @@
+{
+  "year": 2026,
+  "max_days": 12,
+  "days": {
+    "01": {
+      "day": 1,
+      "title": "Dusty Shed",
+      "part1_solved": true,
+      "part2_solved": true,
+      "part1_ms": 0.196,
+      "part2_ms": 0.178,
+      "part1_solved_at": "2026-12-01T17:01:55.239857+00:00",
+      "part2_solved_at": "2026-12-01T17:02:22.173191+00:00"
+    }
+  }
+}

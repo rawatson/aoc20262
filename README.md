@@ -1,0 +1,60 @@
+# Advent of Code 2026 — Automated Solver Harness (Gemini 4 Neon)
+
+Automated Python 3 harness and documented solutions for [Advent of Code 2026](https://adventofcode.com/2026), powered by **Gemini 4 Neon** via an Antigravity Scheduled Automation.
+
+> **AoC Policy Note:** Per [Advent of Code's copying policy](https://adventofcode.com/2026/about#faq_copying), personal puzzle inputs, session cookies (`.env`), and cached puzzle HTML/prose (`.cache/`) are strictly gitignored and never pushed to this repository.
+
+## Progress
+
+<!-- PROGRESS_TABLE_START -->
+**Stars collected:** 2 / 24 ⭐
+
+| Day | Puzzle | Part 1 | Part 2 | Runtime (P1 / P2) | Solution & Writeup |
+|---:|---|:---:|:---:|---:|---|
+| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | 196 µs / 178 µs | [solution.py](days/day01/solution.py) · [notes](days/day01/README.md) |
+| 02 | [—](https://adventofcode.com/2026/day/2) | · | · | — / — | — |
+| 03 | [—](https://adventofcode.com/2026/day/3) | · | · | — / — | — |
+| 04 | [—](https://adventofcode.com/2026/day/4) | · | · | — / — | — |
+| 05 | [—](https://adventofcode.com/2026/day/5) | · | · | — / — | — |
+| 06 | [—](https://adventofcode.com/2026/day/6) | · | · | — / — | — |
+| 07 | [—](https://adventofcode.com/2026/day/7) | · | · | — / — | — |
+| 08 | [—](https://adventofcode.com/2026/day/8) | · | · | — / — | — |
+| 09 | [—](https://adventofcode.com/2026/day/9) | · | · | — / — | — |
+| 10 | [—](https://adventofcode.com/2026/day/10) | · | · | — / — | — |
+| 11 | [—](https://adventofcode.com/2026/day/11) | · | · | — / — | — |
+| 12 | [—](https://adventofcode.com/2026/day/12) | · | · | — / — | — |
+<!-- PROGRESS_TABLE_END -->
+
+## Harness Commands
+
+```bash
+# Check unlocked days and solved status
+python3 aoc.py status
+
+# Fetch & cache puzzle prompt + personal input for a day
+python3 aoc.py fetch 1
+
+# Create days/dayXX/solution.py and README.md templates
+python3 aoc.py scaffold 1
+
+# Run example tests from days/dayXX/solution.py
+python3 aoc.py test 1
+
+# Run solution on personal input with timing
+python3 aoc.py run 1
+
+# Validate & submit answer on adventofcode.com (unlocks Part 2 automatically)
+python3 aoc.py submit 1 1
+python3 aoc.py submit 1 2
+
+# Refresh README progress table
+python3 aoc.py docs
+
+# Commit & push a completed day to GitHub
+python3 aoc.py publish 1
+```
+
+## Setup
+
+1. Copy `.env.example` to `.env` and paste your `adventofcode.com` `session` cookie (`chmod 600 .env`).
+2. Run `python3 aoc.py status` to verify authentication and unlocked puzzles.

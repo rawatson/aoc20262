@@ -1,0 +1,10 @@
+[project]
+name = "aoc2026"
+version = "0.1.0"
+description = "Automated Advent of Code 2026 solver harness & documented Python solutions (Gemini 4 Neon)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+aoc = "harness.cli:main"
