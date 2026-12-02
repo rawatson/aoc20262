@@ -11,6 +11,16 @@
       "part2_ms": 0.178,
       "part1_solved_at": "2026-12-01T17:01:55.239857+00:00",
       "part2_solved_at": "2026-12-01T17:02:22.173191+00:00"
+    },
+    "02": {
+      "day": 2,
+      "title": "Fulminating Farmland",
+      "part1_solved": true,
+      "part2_solved": true,
+      "part1_ms": 0.039,
+      "part2_ms": 0.021,
+      "part1_solved_at": "2026-12-02T05:01:36.726541+00:00",
+      "part2_solved_at": "2026-12-02T05:02:31.784030+00:00"
     }
   }
 }
