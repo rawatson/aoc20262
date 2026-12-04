@@ -31,6 +31,16 @@
       "part2_ms": 44.607,
       "part1_solved_at": "2026-12-03T05:01:38.836384+00:00",
       "part2_solved_at": "2026-12-03T05:02:39.627987+00:00"
+    },
+    "04": {
+      "day": 4,
+      "title": "Perilous Pier",
+      "part1_solved": true,
+      "part2_solved": true,
+      "part1_ms": 1.761,
+      "part2_ms": 47.521,
+      "part1_solved_at": "2026-12-04T05:01:51.089697+00:00",
+      "part2_solved_at": "2026-12-04T05:02:59.653523+00:00"
     }
   }
 }

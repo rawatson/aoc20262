@@ -7,14 +7,14 @@ Automated Python 3 harness and documented solutions for [Advent of Code 2026](ht
 ## Progress
 
 <!-- PROGRESS_TABLE_START -->
-**Stars collected:** 6 / 24 ⭐
+**Stars collected:** 8 / 24 ⭐
 
 | Day | Puzzle | Part 1 | Part 2 | Runtime (P1 / P2) | Solution & Writeup |
 |---:|---|:---:|:---:|---:|---|
 | 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | 196 µs / 178 µs | [solution.py](days/day01/solution.py) · [notes](days/day01/README.md) |
 | 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ | 39 µs / 21 µs | [solution.py](days/day02/solution.py) · [notes](days/day02/README.md) |
 | 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ | 851 µs / 44.61 ms | [solution.py](days/day03/solution.py) · [notes](days/day03/README.md) |
-| 04 | [—](https://adventofcode.com/2026/day/4) | · | · | — / — | — |
+| 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ | 1.76 ms / 47.52 ms | [solution.py](days/day04/solution.py) · [notes](days/day04/README.md) |
 | 05 | [—](https://adventofcode.com/2026/day/5) | · | · | — / — | — |
 | 06 | [—](https://adventofcode.com/2026/day/6) | · | · | — / — | — |
 | 07 | [—](https://adventofcode.com/2026/day/7) | · | · | — / — | — |
