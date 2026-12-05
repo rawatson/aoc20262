@@ -41,6 +41,16 @@
       "part2_ms": 47.521,
       "part1_solved_at": "2026-12-04T05:01:51.089697+00:00",
       "part2_solved_at": "2026-12-04T05:02:59.653523+00:00"
+    },
+    "05": {
+      "day": 5,
+      "title": "Rhythmic Factory",
+      "part1_solved": true,
+      "part2_solved": true,
+      "part1_ms": 0.06,
+      "part2_ms": 6.273,
+      "part1_solved_at": "2026-12-05T05:01:36.386331+00:00",
+      "part2_solved_at": "2026-12-05T05:02:00.532654+00:00"
     }
   }
 }
