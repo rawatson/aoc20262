@@ -5,6 +5,8 @@ description: End-to-end Advent of Code 2026 daily solving, validation, documenta
 
 # Advent of Code 2026 Daily Solver Procedure
 
+> **Strict Integrity Rule:** Solve every puzzle independently from first principles. **Never** use `search_web`, `browser`, `curl`, or any other tool to search the web or look up external hints, discussions, or other people's solutions. Only interact with `adventofcode.com` through `python3 aoc.py` (and push your own repo via `python3 aoc.py publish`).
+
 Follow these exact steps whenever solving a newly unlocked Advent of Code 2026 puzzle (or catching up on any unsolved unlocked days).
 
 ## 1. Check Unlocked & Unsolved Days
