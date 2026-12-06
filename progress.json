@@ -51,6 +51,16 @@
       "part2_ms": 6.273,
       "part1_solved_at": "2026-12-05T05:01:36.386331+00:00",
       "part2_solved_at": "2026-12-05T05:02:00.532654+00:00"
+    },
+    "06": {
+      "day": 6,
+      "title": "Obscured Airfield",
+      "part1_solved": true,
+      "part2_solved": true,
+      "part1_ms": 1.37,
+      "part2_ms": 1.359,
+      "part1_solved_at": "2026-12-06T05:01:36.867113+00:00",
+      "part2_solved_at": "2026-12-06T05:02:22.516050+00:00"
     }
   }
 }
