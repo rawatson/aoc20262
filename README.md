@@ -7,7 +7,7 @@ Automated Python 3 harness and documented solutions for [Advent of Code 2026](ht
 ## Progress
 
 <!-- PROGRESS_TABLE_START -->
-**Stars collected:** 12 / 24 ⭐
+**Stars collected:** 14 / 24 ⭐
 
 | Day | Puzzle | Part 1 | Part 2 | Runtime (P1 / P2) | Solution & Writeup |
 |---:|---|:---:|:---:|---:|---|
@@ -17,7 +17,7 @@ Automated Python 3 harness and documented solutions for [Advent of Code 2026](ht
 | 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ | 1.76 ms / 47.52 ms | [solution.py](days/day04/solution.py) · [notes](days/day04/README.md) |
 | 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ | 60 µs / 6.27 ms | [solution.py](days/day05/solution.py) · [notes](days/day05/README.md) |
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ | 1.37 ms / 1.36 ms | [solution.py](days/day06/solution.py) · [notes](days/day06/README.md) |
-| 07 | [—](https://adventofcode.com/2026/day/7) | · | · | — / — | — |
+| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ | 1.20 ms / 9.05 ms | [solution.py](days/day07/solution.py) · [notes](days/day07/README.md) |
 | 08 | [—](https://adventofcode.com/2026/day/8) | · | · | — / — | — |
 | 09 | [—](https://adventofcode.com/2026/day/9) | · | · | — / — | — |
 | 10 | [—](https://adventofcode.com/2026/day/10) | · | · | — / — | — |
