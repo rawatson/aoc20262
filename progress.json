@@ -71,6 +71,16 @@
       "part2_ms": 9.05,
       "part1_solved_at": "2026-12-07T05:02:01.680482+00:00",
       "part2_solved_at": "2026-12-07T05:03:06.910351+00:00"
+    },
+    "08": {
+      "day": 8,
+      "title": "Word Pass",
+      "part1_solved": true,
+      "part2_solved": true,
+      "part1_ms": 0.019,
+      "part2_ms": 0.027,
+      "part1_solved_at": "2026-12-08T05:01:35.102757+00:00",
+      "part2_solved_at": "2026-12-08T05:02:00.031956+00:00"
     }
   }
 }
