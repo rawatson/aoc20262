@@ -81,6 +81,16 @@
       "part2_ms": 0.027,
       "part1_solved_at": "2026-12-08T05:01:35.102757+00:00",
       "part2_solved_at": "2026-12-08T05:02:00.031956+00:00"
+    },
+    "09": {
+      "day": 9,
+      "title": "Peaceful Parlor",
+      "part1_solved": true,
+      "part2_solved": true,
+      "part1_ms": 25.551,
+      "part2_ms": 33.2,
+      "part1_solved_at": "2026-12-09T05:02:37.952982+00:00",
+      "part2_solved_at": "2026-12-09T05:04:03.661099+00:00"
     }
   }
 }
