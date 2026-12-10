@@ -91,6 +91,16 @@
       "part2_ms": 33.2,
       "part1_solved_at": "2026-12-09T05:02:37.952982+00:00",
       "part2_solved_at": "2026-12-09T05:04:03.661099+00:00"
+    },
+    "10": {
+      "day": 10,
+      "title": "Icy Expanse",
+      "part1_solved": true,
+      "part2_solved": true,
+      "part1_ms": 2.507,
+      "part2_ms": 164.318,
+      "part1_solved_at": "2026-12-10T05:01:54.221116+00:00",
+      "part2_solved_at": "2026-12-10T05:02:59.488497+00:00"
     }
   }
 }
