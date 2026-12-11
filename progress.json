@@ -101,6 +101,16 @@
       "part2_ms": 164.318,
       "part1_solved_at": "2026-12-10T05:01:54.221116+00:00",
       "part2_solved_at": "2026-12-10T05:02:59.488497+00:00"
+    },
+    "11": {
+      "day": 11,
+      "title": "Sprawling Warehouse",
+      "part1_solved": true,
+      "part2_solved": true,
+      "part1_ms": 0.097,
+      "part2_ms": 64.406,
+      "part1_solved_at": "2026-12-11T05:01:32.089883+00:00",
+      "part2_solved_at": "2026-12-11T05:02:29.949660+00:00"
     }
   }
 }
