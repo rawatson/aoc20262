@@ -7,7 +7,7 @@ Automated Python 3 harness and documented solutions for [Advent of Code 2026](ht
 ## Progress
 
 <!-- PROGRESS_TABLE_START -->
-**Stars collected:** 22 / 24 ⭐
+**Stars collected:** 24 / 24 ⭐
 
 | Day | Puzzle | Part 1 | Part 2 | Runtime (P1 / P2) | Solution & Writeup |
 |---:|---|:---:|:---:|---:|---|
@@ -22,7 +22,7 @@ Automated Python 3 harness and documented solutions for [Advent of Code 2026](ht
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐ | ⭐ | 25.55 ms / 33.20 ms | [solution.py](days/day09/solution.py) · [notes](days/day09/README.md) |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐ | ⭐ | 2.51 ms / 164.32 ms | [solution.py](days/day10/solution.py) · [notes](days/day10/README.md) |
 | 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐ | ⭐ | 97 µs / 64.41 ms | [solution.py](days/day11/solution.py) · [notes](days/day11/README.md) |
-| 12 | [—](https://adventofcode.com/2026/day/12) | · | · | — / — | — |
+| 12 | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) | ⭐ | ⭐ | 242.15 ms / 0 µs | [solution.py](days/day12/solution.py) · [notes](days/day12/README.md) |
 <!-- PROGRESS_TABLE_END -->
 
 ## Harness Commands

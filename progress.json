@@ -111,6 +111,16 @@
       "part2_ms": 64.406,
       "part1_solved_at": "2026-12-11T05:01:32.089883+00:00",
       "part2_solved_at": "2026-12-11T05:02:29.949660+00:00"
+    },
+    "12": {
+      "day": 12,
+      "title": "Unfathomable Workshop",
+      "part1_solved": true,
+      "part2_solved": true,
+      "part1_ms": 242.146,
+      "part2_ms": 0.0,
+      "part1_solved_at": "2026-12-12T05:02:50.751651+00:00",
+      "part2_solved_at": "2026-12-12T05:03:42.796304+00:00"
     }
   }
 }

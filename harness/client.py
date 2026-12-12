@@ -204,6 +204,7 @@ class ParsedDayPage:
     form_level: int | None
     form_hidden_answer: str | None
     logged_in: bool
+    both_complete: bool = False
 
 
 def parse_day_page(page_html: str) -> ParsedDayPage:
@@ -256,6 +257,8 @@ def parse_day_page(page_html: str) -> ParsedDayPage:
         if m_hid:
             form_hidden_answer = html.unescape(m_hid.group(1))
 
+    both_complete = 'class="day-success"' in page_html or "Both parts of this puzzle are complete" in page_html
+
     return ParsedDayPage(
         title=title,
         articles_md=articles_md,
@@ -263,6 +266,7 @@ def parse_day_page(page_html: str) -> ParsedDayPage:
         form_level=form_level,
         form_hidden_answer=form_hidden_answer,
         logged_in=logged_in,
+        both_complete=both_complete,
     )
 
 
@@ -380,9 +384,12 @@ def fetch_day_page(day: int, refresh: bool = False) -> ParsedDayPage:
         state["part1"]["solved"] = True
         state["part1"]["answer"] = parsed.solved_answers[0]
         state["part1"]["solved_at"] = state["part1"]["solved_at"] or now_iso
-    if len(parsed.solved_answers) >= 2:
+    if len(parsed.solved_answers) >= 2 or parsed.both_complete:
         state["part2"]["solved"] = True
-        state["part2"]["answer"] = parsed.solved_answers[1]
+        if len(parsed.solved_answers) >= 2:
+            state["part2"]["answer"] = parsed.solved_answers[1]
+        elif state["part2"]["answer"] is None:
+            state["part2"]["answer"] = "★"
         state["part2"]["solved_at"] = state["part2"]["solved_at"] or now_iso
 
     save_day_state(day, state)
@@ -466,7 +473,7 @@ def submit_answer(day: int, part: int, answer: str | int, wait_on_rate_limit: bo
     raw_msg = html_fragment_to_markdown(m_article.group(1)).strip() if m_article else resp_html[:500]
     lower = raw_msg.lower()
 
-    if "that's the right answer" in lower:
+    if "that's the right answer" in lower or "you've finished every puzzle" in lower or "congratulations!" in lower:
         pstate["solved"] = True
         pstate["answer"] = ans_str
         pstate["solved_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
